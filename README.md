@@ -1,7 +1,10 @@
 # Fjordlight Post
 
-<!-- TODO after approval: add the public repository badge / URL here.
-     Placeholder only — no repository exists yet, and none should be invented. -->
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/c6179281-oss/fjordlight-post/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/c6179281-oss/fjordlight-post/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+
+Bounty: https://make.fun/bounty/best-flight-game-20261220-1200
 
 A sunrise mail flight over a Norwegian fjord, built for the make.fun
 "best flight game" bounty. You fly a cream-and-teal high-wing mail plane from a
